@@ -40,9 +40,9 @@ class CRM_Core_ScheduledJob {
 
   var $name = NULL;
 
-  var $apiParams = array();
+  var $apiParams = [];
 
-  var $remarks = array();
+  var $remarks = [];
 
   /**
    * @param array $params
@@ -60,7 +60,7 @@ class CRM_Core_ScheduledJob {
     // testing in the cron job setup. To permanenty require
     // hardcoded api version, it's enough to move below line
     // under following if block.
-    $this->apiParams = array('version' => $this->version);
+    $this->apiParams = ['version' => $this->version];
 
     if (!empty($this->parameters)) {
       $lines = explode("\n", $this->parameters);
